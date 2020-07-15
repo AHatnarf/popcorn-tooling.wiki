@@ -16,9 +16,17 @@ Pipeline
 
 Code base to support distributed signals is actively being integrated into this version of Popcorn Linux. 
 
+### Benchmarking
+
+There are NPB benchmarks and NGNIX test code found [here](https://github.com/ssrg-vt/popcorn-benchmark/tree/master/homogeneous_test_suits). These have not been run with this "5.2" version of Popcorn Linux. Results for this stable version of Popcorn Linux is in our current work queue. 
+
+### Linux 5.7
+
+Porting the code for Linux 5.7 is also actively being worked on. We hope to have a stable 5.7 version soon. 
+
 ### Heterogenous Popcorn Linux
 
-Currently, the code base being purported for mainlining into the upstream kernel is the core distributed thread migration features (X86 only). Virginia Tech research teams, however, have already developed a version of Popcorn Linux that allows applications to concurrently execute across ISA-different cores (.e.g. X86, ARM). This version adds an LLVM-compiler toolchain to the stack.
+Currently, the code base being purported for mainlining into the upstream kernel is the core distributed thread migration feature set (X86 only). Virginia Tech research teams, however, have already developed a version of Popcorn Linux that allows applications to concurrently execute across ISA-different cores (.e.g. X86, ARM). This version adds an LLVM-compiler toolchain to the stack.
 
 Both the compiler toolchain and the heterogeneous implementation of Popcorn Linux may be found at these github locations. Note these branches are in a constant state of flux and may not be stable versions.
 
