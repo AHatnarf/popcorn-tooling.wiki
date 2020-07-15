@@ -10,7 +10,7 @@ This guide was created while using Ubuntu 18.04. It requires having `git`, `dock
 
 To install with apt: ```sudo apt install -y docker-compose git```
 
-You'll also need a base x86 VM, the image we use in this guide is provided [here](http://github.com/ahughes12/TODO). This will be saved as base.img in the disks folder we define later in the guide.
+You'll also need a base x86 VM, the image we use in this guide is provided [here](https://drive.google.com/file/d/1iMNfIWihIUb-L_j5qUD3fbOXJrYMlj28/view?usp=sharing). This will be saved as base.img in the disks folder we define later in the guide.
 
 ## Getting the code
 You'll need the Popcorn library and Popcorn kernel. We'll use the branch from the first RFC in this example. To get these navigate to the directory you'd like to use, then run the following:
