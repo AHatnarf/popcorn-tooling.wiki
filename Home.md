@@ -26,4 +26,4 @@ Both the compiler toolchain and the heterogeneous implementation of Popcorn Linu
 
 [LLVM Compiler](https://github.com/ssrg-vt/popcorn-compiler)
 
-Finally, please read Popcorn Linux’s security disclaimer here.
+Finally, please read Popcorn Linux’s security disclaimer [here](https://github.com/ahughes12/popcorn-tooling/wiki/Security-Disclaimer).
