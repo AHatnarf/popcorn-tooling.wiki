@@ -37,9 +37,7 @@ To set up folders for logs and other features you'll want to make folders for po
     - /home/popcorn/ccache:/app/ccache
     - /home/popcorn/logs:/app/logs
 ```
-Make sure that the base.img is put into the disks subdirectory. Then we can coopy an example Linux config that is available [here](https://github.com/ahughes12/popcorn-tooling/blob/master/example.config):
-
-` cp example.config popcorn-kernel/.config`
+Make sure that the base.img is put into the disks subdirectory. Then we can coopy an example Linux config that is available [here](https://github.com/ahughes12/popcorn-tooling/blob/master/example.config): ` cp example.config popcorn-kernel/.config`
 
 ## Running tests
 Before running tests you'll need to make sure the tap/tun driver is loaded. You can do this with `lsmod | grep tun`. If it is loaded tun & the module size will be printed to the terminal. If it isn't loaded you'll need to find a way to load it for your Linux distribution.
