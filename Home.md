@@ -6,7 +6,7 @@ Popcorn Linux is a Linux kernel-based software stack that enables applications t
 
 This version of Popcorn Linux was published as an RFC to the kernel mailing list in April 2020. It supports only x86 configurations, and it is based off of Linux 5.2 commit 72a20ce. The stack includes a modified kernel and a userspace run-time library. Our objective is to arrive at a version of Popcorn Linux that may be included in the upstream Linux kernel.  For this we wish to work closely with the kernel developer community. We appreciate your feedback and input in the project. 
 
-To get started with Popcorn Linux, please visit our [getting started section](https://github.com/ahughes12/popcorn-tooling/wiki/Getting-Started).
+To get started with Popcorn Linux, please visit our [getting started page](https://github.com/ahughes12/popcorn-tooling/wiki/Getting-Started).
   
 
 Pipeline
