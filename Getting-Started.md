@@ -6,7 +6,7 @@ This section will cover the software setup for working with Popcorn.
 * [Interacting with the container & VM](#interacting-with-the-container)
 
 ## Software dependencies
-This guide was created while using Ubuntu 18.04. It requires having `git`, `docker compose` and it's dependencies installed .
+This guide was created while using Ubuntu 16.04. It requires having `git`, `docker compose` and it's dependencies installed .
 
 To install with apt: ```sudo apt install -y docker-compose git```
 
