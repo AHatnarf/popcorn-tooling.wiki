@@ -10,13 +10,14 @@ Popcorn Linux three key components are:
     
 ## Message Layer
 
-Popcorn views compute resources as nodes. Each Popcorn node may be multiple cores running an instance of the Linux kernel. Each node registers itself in the network via the message layer TCP/IP socket. Through the message layer interface Popcorn processes may communicate with each other using Popcorn type messages. These messages are used to implement VMA coherency, signal process migration and exit as well as manage the necessary distributed locks
+Popcorn views compute resources as nodes. Each Popcorn node may be multiple cores running an instance of the Linux kernel. Each node registers itself in the network via the message layer TCP/IP socket. Through the message layer interface Popcorn processes may communicate with each other using Popcorn type messages. These messages are used to implement VMA coherency, signal process migration and exit as well as manage the necessary distributed locks. 
 
-The two key components for the message layer may be found at:
+The key components for the message layer may be found at:
 
 ```
 drivers/msg_layer/socket.c
 kernel/popcorn/pcn_kmsg.c
+include/popcorn/pcn_kmsg.h [contains list of message types defined by pcn_kmsg_type]
 ```
 When installing ```msg_socket.ko```, the compiled kernel module, nodes register with each other to allow for popcorn applications to use the distributed thread migration resources. You may view and example of the node setup and message layer loading [here](https://github.com/ahughes12/popcorn-tooling/blob/master/compile.sh). Our [getting started page](https://github.com/ahughes12/popcorn-tooling/wiki/Getting-Started) has a full explanation on how we use this particular script to load the message layer and setup Popcorn Linux.
 
