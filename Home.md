@@ -4,7 +4,7 @@ Background
 ==========
 Popcorn Linux is a Linux kernel-based software stack that enables applications to execute, with a shared code base, on distributed hosts. Popcorn allows applications to start execution on a particular host and migrate, at run-time, to a remote host. Multi-threaded applications may migrate any particular thread to any remote host.
 
-This version of Popcorn Linux was published as an RFC to the kernel mailing list in April 2020. It supports only x86 configurations, and it is based off of Linux 5.2 commit 72a20ce. The stack includes a modified kernel and a userspace run-time library. Our objective is to arrive at a version of Popcorn Linux that may be included in the upstream Linux kernel.  For this we wish to work closely with the kernel developer community. We appreciate your feedback and input in the project. 
+This version of Popcorn Linux was published as an RFC to the kernel mailing list in April 2020. It supports only x86 configurations, and it is based off of Linux 5.2 commit `72a20ce`. The stack includes a modified kernel and a userspace run-time library. Our objective is to arrive at a version of Popcorn Linux that may be included in the upstream Linux kernel.  For this we wish to work closely with the kernel developer community. We appreciate your feedback and input in the project. 
 
 To get started with Popcorn Linux, please visit our [Getting Started page](https://github.com/ahughes12/popcorn-tooling/wiki/Getting-Started).
 
