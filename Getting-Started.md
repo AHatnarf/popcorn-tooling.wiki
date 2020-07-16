@@ -50,7 +50,7 @@ Running the following should be enough to compile all code, start VMs, and run t
 docker-compose up
 ```
 
-At the end of testing the container will pause, allowing you to interact with the container. If you would like tests to cleanly exit you can remove the `- INTERACTIVE=1` line in the docker-compose.yml.
+By default docker will pull the image uploaded at Docker Hub indicated by docker-compose.yml. At the end of testing the container will pause, allowing you to interact with the container. If you would like tests to cleanly exit you can remove the `- INTERACTIVE=1` line in the docker-compose.yml.
 
  ##  Interacting with the container & VMs
 This is assuming that tests have been run, and the container is now waiting in interactive mode. To get a shell on the docker container: 
