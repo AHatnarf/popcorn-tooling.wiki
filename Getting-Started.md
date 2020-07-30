@@ -50,7 +50,11 @@ Running the following should be enough to compile all code, start VMs, and run t
 docker-compose up
 ```
 
-By default docker will pull the image uploaded at Docker Hub indicated by docker-compose.yml. You may view the script the docker image executes [here](https://github.com/ahughes12/popcorn-tooling/blob/master/compile.sh). At the end of testing the container will pause, allowing you to interact with the container. If you would like tests to cleanly exit you can remove the `- INTERACTIVE=1` line in the docker-compose.yml.
+By default docker will pull the image uploaded at Docker Hub indicated by docker-compose.yml. You may view the script the docker image executes [here](https://github.com/ahughes12/popcorn-tooling/blob/master/compile.sh). The script then runs tests according to an Ansible playbook which can be found [here](https://github.com/ahughes12/popcorn-tooling/blob/master/popcorn_tests.yml). This Ansible playbook runs functional tests on node 0. You can customize tests by editing and bind mounting over it (in the docker-compose.yml) with your own playbook:
+
+```- /home/popcorn/popcorn_tests.yml:/app/popcorn_tests.yml```
+
+At the end of testing the container will pause, allowing you to interact with the container. If you would like tests to cleanly exit you can remove the `- INTERACTIVE=1` line in the docker-compose.yml.
 
  ##  Interacting with the container & VMs
 This is assuming that tests have been run, and the container is now waiting in interactive mode. To get a shell on the docker container: 
