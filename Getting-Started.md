@@ -31,8 +31,9 @@ docker-compose.yml  popcorn-kernel  popcorn-kernel-lib
 
 To set up folders for logs and other features you'll want to make folders for popcorn, you'll need to create and set the paths on the host for the following volumes in the `docker-compose.yml` (an example host path is `/home/popcorn/gitlab/rfc/popcorn-kernel`):
 ```
-    - /home/popcorn/gitlab/rfc/popcorn-kernel:/app/linux
-    - /home/popcorn/gitlab/rfc/popcorn-kernel-lib:/app/popcorn-lib
+    - /home/popcorn/popcorn-kernel:/app/linux
+    - /home/popcorn/share:/app/share
+    - /home/popcorn/popcorn-kernel-lib:/app/popcorn-lib
     - /home/popcorn/disks:/app/disks
     - /home/popcorn/ccache:/app/ccache
     - /home/popcorn/logs:/app/logs
